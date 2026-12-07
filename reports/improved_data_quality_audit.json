@@ -1,0 +1,310 @@
+{
+  "raw_source_audit_available": true,
+  "raw_archive": "C:\\Users\\rajad\\Downloads\\project1\\US_house_prediction\\data\\raw\\kaggle_usa_real_estate_dataset_v25.zip",
+  "source_rows": 2226382,
+  "status_counts": {
+    "for_sale": 1389306,
+    "ready_to_build": 25067,
+    "sold": 812009
+  },
+  "missing_values_by_source_column": {
+    "brokered_by": 4533,
+    "status": 0,
+    "price": 1541,
+    "bed": 481317,
+    "bath": 511771,
+    "acre_lot": 325589,
+    "street": 10866,
+    "city": 1407,
+    "state": 8,
+    "zip_code": 299,
+    "house_size": 568484,
+    "prev_sold_date": 734297
+  },
+  "numeric_extremes": {
+    "price": {
+      "nonmissing_values": 2224841,
+      "minimum": 0.0,
+      "p99": 3899000.0,
+      "p999": 14500000.0,
+      "maximum": 2147483600.0,
+      "values_above_10m_usd": 3996
+    },
+    "bed": {
+      "nonmissing_values": 1745065,
+      "minimum": 1.0,
+      "p99": 7.0,
+      "p999": 14.0,
+      "maximum": 473.0,
+      "values_above_100": 18
+    },
+    "bath": {
+      "nonmissing_values": 1714611,
+      "minimum": 1.0,
+      "p99": 6.0,
+      "p999": 12.0,
+      "maximum": 830.0,
+      "values_above_100": 15
+    },
+    "house_size": {
+      "nonmissing_values": 1657898,
+      "minimum": 4.0,
+      "p99": 6439.030000000028,
+      "p999": 14512.926999998977,
+      "maximum": 1040400400.0,
+      "values_above_50000_sqft": 156,
+      "values_above_100000_sqft": 100
+    },
+    "acre_lot": {
+      "nonmissing_values": 1900793,
+      "minimum": 0.0,
+      "p99": 98.0,
+      "p999": 896.6976000000956,
+      "maximum": 100000.0,
+      "values_above_1000_acres": 1719,
+      "values_above_10000_acres": 361
+    }
+  },
+  "exact_duplicate_source_rows": 0,
+  "duplicate_detection_method": "64-bit row hashes across source columns as recorded in the existing data audit.",
+  "property_duplicate_assessment": "No documented unique parcel/listing identifier is available. The numeric street field is not treated as a reliable property key; exact duplicate source rows are the only defensible duplicate count.",
+  "state_sample_sizes_in_cleaned_data": [
+    {
+      "state": "CALIFORNIA",
+      "records": 125013
+    },
+    {
+      "state": "FLORIDA",
+      "records": 85592
+    },
+    {
+      "state": "TEXAS",
+      "records": 80548
+    },
+    {
+      "state": "WASHINGTON",
+      "records": 36923
+    },
+    {
+      "state": "ARIZONA",
+      "records": 34126
+    },
+    {
+      "state": "VIRGINIA",
+      "records": 32676
+    },
+    {
+      "state": "ILLINOIS",
+      "records": 31835
+    },
+    {
+      "state": "NEW YORK",
+      "records": 31759
+    },
+    {
+      "state": "PENNSYLVANIA",
+      "records": 29488
+    },
+    {
+      "state": "GEORGIA",
+      "records": 28943
+    },
+    {
+      "state": "MASSACHUSETTS",
+      "records": 27811
+    },
+    {
+      "state": "NORTH CAROLINA",
+      "records": 27462
+    },
+    {
+      "state": "MARYLAND",
+      "records": 25041
+    },
+    {
+      "state": "OHIO",
+      "records": 21031
+    },
+    {
+      "state": "MINNESOTA",
+      "records": 18386
+    },
+    {
+      "state": "OKLAHOMA",
+      "records": 18083
+    },
+    {
+      "state": "WISCONSIN",
+      "records": 18068
+    },
+    {
+      "state": "MISSOURI",
+      "records": 14952
+    },
+    {
+      "state": "NEW JERSEY",
+      "records": 14637
+    },
+    {
+      "state": "OREGON",
+      "records": 11642
+    },
+    {
+      "state": "SOUTH CAROLINA",
+      "records": 11124
+    },
+    {
+      "state": "IOWA",
+      "records": 9158
+    },
+    {
+      "state": "NEW MEXICO",
+      "records": 7891
+    },
+    {
+      "state": "KENTUCKY",
+      "records": 6899
+    },
+    {
+      "state": "ALABAMA",
+      "records": 6765
+    },
+    {
+      "state": "MICHIGAN",
+      "records": 6093
+    },
+    {
+      "state": "RHODE ISLAND",
+      "records": 4737
+    },
+    {
+      "state": "COLORADO",
+      "records": 4676
+    },
+    {
+      "state": "IDAHO",
+      "records": 4625
+    },
+    {
+      "state": "TENNESSEE",
+      "records": 4294
+    },
+    {
+      "state": "KANSAS",
+      "records": 4043
+    },
+    {
+      "state": "ARKANSAS",
+      "records": 4024
+    },
+    {
+      "state": "NEVADA",
+      "records": 3955
+    },
+    {
+      "state": "DISTRICT OF COLUMBIA",
+      "records": 3703
+    },
+    {
+      "state": "WEST VIRGINIA",
+      "records": 3667
+    },
+    {
+      "state": "DELAWARE",
+      "records": 3287
+    },
+    {
+      "state": "MONTANA",
+      "records": 2763
+    },
+    {
+      "state": "LOUISIANA",
+      "records": 2639
+    },
+    {
+      "state": "MISSISSIPPI",
+      "records": 1361
+    },
+    {
+      "state": "UTAH",
+      "records": 587
+    },
+    {
+      "state": "PUERTO RICO",
+      "records": 462
+    },
+    {
+      "state": "HAWAII",
+      "records": 249
+    },
+    {
+      "state": "NEBRASKA",
+      "records": 191
+    },
+    {
+      "state": "VIRGIN ISLANDS",
+      "records": 145
+    },
+    {
+      "state": "INDIANA",
+      "records": 117
+    },
+    {
+      "state": "SOUTH DAKOTA",
+      "records": 92
+    },
+    {
+      "state": "NEW HAMPSHIRE",
+      "records": 79
+    },
+    {
+      "state": "CONNECTICUT",
+      "records": 64
+    },
+    {
+      "state": "WYOMING",
+      "records": 26
+    },
+    {
+      "state": "NORTH DAKOTA",
+      "records": 25
+    },
+    {
+      "state": "VERMONT",
+      "records": 4
+    },
+    {
+      "state": "MAINE",
+      "records": 3
+    }
+  ],
+  "geographic_fields_absent": [
+    "county",
+    "latitude",
+    "longitude"
+  ],
+  "property_fields_absent": [
+    "property_type",
+    "year_built"
+  ],
+  "cleaned_feature_missing_counts": {
+    "bedrooms": 69915,
+    "bathrooms": 77870,
+    "living_area_sqft": 103627,
+    "lot_area_acres": 108580,
+    "state": 0,
+    "city": 98,
+    "zip_code": 12,
+    "price_usd": 0
+  },
+  "price_outliers": {
+    "threshold_usd": 1072000,
+    "rows_above_threshold_retained": 57795,
+    "upper_extreme_policy": "No positive price rows are excluded solely because their price is high."
+  },
+  "model_measurement_policy": {
+    "bedrooms_and_bathrooms": "Existing cleaning converts negative/unparseable values and counts above 100 to missing without dropping the price record.",
+    "living_area_sqft": "Values above 50,000 sq ft are treated as missing by the new candidate pipeline; the source row and price remain.",
+    "lot_area_acres": "Large lot values are retained and log-transformed; very large lots may be legitimate rural properties."
+  }
+}

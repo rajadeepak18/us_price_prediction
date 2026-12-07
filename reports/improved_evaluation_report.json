@@ -1,0 +1,88 @@
+{
+  "dataset": "Kaggle USA Real Estate Dataset, version 25",
+  "source_url": "https://www.kaggle.com/datasets/ahmedshahriarsakib/usa-real-estate-dataset",
+  "selection_rule": "A new candidate is selected only when its grouped validation RMSE is lower than the existing saved baseline XGBoost on the same geographic split.",
+  "improvement_accepted": true,
+  "best_candidate_model": "extra_trees_original_target",
+  "production_model": "extra_trees_original_target",
+  "production_model_path": "models\\kaggle_improved_model.joblib",
+  "baseline_validation_metrics": {
+    "mae_usd": 213605.1738885617,
+    "rmse_usd": 649542.7684258169,
+    "r2": 0.2753809665937137,
+    "rmsle": 0.6264078268634496
+  },
+  "baseline_test_metrics": {
+    "mae_usd": 186628.71781309188,
+    "rmse_usd": 543038.7370520572,
+    "r2": 0.2946653265906024,
+    "rmsle": 0.6328161192114017
+  },
+  "production_validation_metrics": {
+    "mae_usd": 189590.91245199012,
+    "rmse_usd": 589822.5772293851,
+    "r2": 0.40250122627171825,
+    "rmsle": 0.6112984740500204
+  },
+  "production_test_metrics": {
+    "mae_usd": 168857.55489647505,
+    "rmse_usd": 500637.0775282917,
+    "r2": 0.4005131876939093,
+    "rmsle": 0.638794021138491
+  },
+  "validation_rmse_improvement_percent": 9.194189220390388,
+  "sample_rows": 100642,
+  "training_rows": 60350,
+  "validation_rows": 20295,
+  "test_rows": 19997,
+  "train_group_count": 7676,
+  "validation_group_count": 2559,
+  "test_group_count": 2559,
+  "all_sampled_states_in_training": true,
+  "selection_uses_test_metrics": false,
+  "minimum_subgroup_records": 25,
+  "state_performance_groups_reported": 38,
+  "property_type_performance": {
+    "available": false,
+    "reason": "The observed dataset schema has no property_type field."
+  },
+  "feature_engineering": {
+    "derived_features": [
+      "living_area_per_bedroom_sqft",
+      "living_area_per_bathroom_sqft",
+      "lot_to_living_area_ratio",
+      "bathrooms_per_bedroom"
+    ],
+    "living_area_extreme_policy": "Values above 50,000 sq ft are imputed as missing in new candidates; records and target prices are retained.",
+    "categorical_encoding": "Cross-fitted TargetEncoder; all preprocessing fits on each training fold.",
+    "target_variants": [
+      "original",
+      "log1p"
+    ]
+  },
+  "grouped_validation": "Train, validation, and test are disjoint state+ZIP groups; state+city is used when ZIP is missing. All sampled states remain represented in training.",
+  "metrics": {
+    "primary_selection_metric": "validation RMSE (USD)",
+    "secondary_metrics": [
+      "MAE (USD)",
+      "R2",
+      "RMSLE"
+    ],
+    "test_metrics_are_independent": true
+  },
+  "reports": {
+    "model_comparison": "reports\\improved_model_comparison.csv",
+    "state_performance": "reports\\state_performance.csv",
+    "price_range_performance": "reports\\price_range_performance.csv",
+    "feature_importance": "reports\\feature_importance.csv",
+    "data_quality_audit": "reports\\improved_data_quality_audit.json",
+    "test_predictions": "reports\\improved_test_predictions.csv"
+  },
+  "limitations": [
+    "Source prices labeled sold are not independently verified against closing or deed records.",
+    "Geographic holdout measures generalization to unseen ZIP groups in represented jurisdictions.",
+    "The schema lacks county, coordinates, year built, and property type.",
+    "Extreme positive target prices are retained and can dominate USD RMSE and R2.",
+    "No statistically calibrated prediction interval is provided."
+  ]
+}

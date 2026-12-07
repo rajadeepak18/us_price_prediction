@@ -1,0 +1,5 @@
+property_use_code,property_type,sale_count,median_price_usd
+001,Single family,6249,660000.0
+004,Condominiums,7323,430000.0
+005,Cooperatives,38,107500.0
+008,Multifamily (<10 units),483,746000.0

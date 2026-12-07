@@ -1,0 +1,313 @@
+{
+  "dataset_name": "USA Real Estate Dataset",
+  "kaggle_url": "https://www.kaggle.com/datasets/ahmedshahriarsakib/usa-real-estate-dataset",
+  "owner": "ahmedshahriarsakib",
+  "version": 25,
+  "upstream_source": "Realtor.com",
+  "license": "Kaggle lists 'Other (specified in description)'; the dataset description permits educational use and states rights remain with their respective owners. Do not redistribute the source data without permission.",
+  "archive": {
+    "filename": "kaggle_usa_real_estate_dataset_v25.zip",
+    "compressed_bytes": 40085115,
+    "csv_member": "realtor-data.zip.csv",
+    "uncompressed_csv_bytes": 178858272,
+    "sha256": "79b2d6c5322d3ae8cf236e3c3a14f36f918a57ebaddf6fe829f2c2c2a9d957c2",
+    "last_modified_local": "2026-12-07T12:13:36.740195+05:30"
+  },
+  "source_column_count": 12,
+  "source_schema": [
+    "brokered_by",
+    "status",
+    "price",
+    "bed",
+    "bath",
+    "acre_lot",
+    "street",
+    "city",
+    "state",
+    "zip_code",
+    "house_size",
+    "prev_sold_date"
+  ],
+  "source_rows": 2226382,
+  "source_duplicate_rows_removed_by_hash": 0,
+  "duplicate_detection_method": "64-bit pandas row hashes across all source columns; theoretical hash collision risk is negligible but nonzero.",
+  "cleaning": {
+    "input_rows": 2226382,
+    "sold_rows": 812009,
+    "invalid_or_nonpositive_price_rows": 245,
+    "non_us_or_missing_state_sold_rows": 0,
+    "output_rows": 811764,
+    "duplicate_rows_removed_by_hash": 0,
+    "invalid_property_values": {
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "living_area_sqft": 0,
+      "lot_area_acres": 0
+    },
+    "cleaned_rows": 811764,
+    "mean_source_price_usd": 484172.0493554777,
+    "target_definition": "The source price field for rows labeled status='sold'; not independently verified against deed or closing records.",
+    "positive_price_quantiles_usd": {
+      "0.25": 202000.0,
+      "0.5": 344900.0,
+      "0.75": 550000.0,
+      "0.9": 895000.0,
+      "0.95": 1298000.0
+    },
+    "upper_1_5_iqr_price_flag_threshold_usd": 1072000.0,
+    "price_outliers_above_threshold_retained": 57795,
+    "price_outlier_policy": "High prices are flagged for analysis but retained; no upper price cap is used to discard potentially genuine expensive homes.",
+    "invalid_property_value_counts": {
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "living_area_sqft": 0,
+      "lot_area_acres": 0
+    },
+    "room_count_policy": "Unparseable or negative bedroom/bathroom values and counts above 100 are set to missing; property prices are retained."
+  },
+  "geographic_coverage": {
+    "observed_jurisdictions_in_sold_training_data": 52,
+    "jurisdictions": [
+      {
+        "state": "CALIFORNIA",
+        "records": 125013
+      },
+      {
+        "state": "FLORIDA",
+        "records": 85592
+      },
+      {
+        "state": "TEXAS",
+        "records": 80548
+      },
+      {
+        "state": "WASHINGTON",
+        "records": 36923
+      },
+      {
+        "state": "ARIZONA",
+        "records": 34126
+      },
+      {
+        "state": "VIRGINIA",
+        "records": 32676
+      },
+      {
+        "state": "ILLINOIS",
+        "records": 31835
+      },
+      {
+        "state": "NEW YORK",
+        "records": 31759
+      },
+      {
+        "state": "PENNSYLVANIA",
+        "records": 29488
+      },
+      {
+        "state": "GEORGIA",
+        "records": 28943
+      },
+      {
+        "state": "MASSACHUSETTS",
+        "records": 27811
+      },
+      {
+        "state": "NORTH CAROLINA",
+        "records": 27462
+      },
+      {
+        "state": "MARYLAND",
+        "records": 25041
+      },
+      {
+        "state": "OHIO",
+        "records": 21031
+      },
+      {
+        "state": "MINNESOTA",
+        "records": 18386
+      },
+      {
+        "state": "OKLAHOMA",
+        "records": 18083
+      },
+      {
+        "state": "WISCONSIN",
+        "records": 18068
+      },
+      {
+        "state": "MISSOURI",
+        "records": 14952
+      },
+      {
+        "state": "NEW JERSEY",
+        "records": 14637
+      },
+      {
+        "state": "OREGON",
+        "records": 11642
+      },
+      {
+        "state": "SOUTH CAROLINA",
+        "records": 11124
+      },
+      {
+        "state": "IOWA",
+        "records": 9158
+      },
+      {
+        "state": "NEW MEXICO",
+        "records": 7891
+      },
+      {
+        "state": "KENTUCKY",
+        "records": 6899
+      },
+      {
+        "state": "ALABAMA",
+        "records": 6765
+      },
+      {
+        "state": "MICHIGAN",
+        "records": 6093
+      },
+      {
+        "state": "RHODE ISLAND",
+        "records": 4737
+      },
+      {
+        "state": "COLORADO",
+        "records": 4676
+      },
+      {
+        "state": "IDAHO",
+        "records": 4625
+      },
+      {
+        "state": "TENNESSEE",
+        "records": 4294
+      },
+      {
+        "state": "KANSAS",
+        "records": 4043
+      },
+      {
+        "state": "ARKANSAS",
+        "records": 4024
+      },
+      {
+        "state": "NEVADA",
+        "records": 3955
+      },
+      {
+        "state": "DISTRICT OF COLUMBIA",
+        "records": 3703
+      },
+      {
+        "state": "WEST VIRGINIA",
+        "records": 3667
+      },
+      {
+        "state": "DELAWARE",
+        "records": 3287
+      },
+      {
+        "state": "MONTANA",
+        "records": 2763
+      },
+      {
+        "state": "LOUISIANA",
+        "records": 2639
+      },
+      {
+        "state": "MISSISSIPPI",
+        "records": 1361
+      },
+      {
+        "state": "UTAH",
+        "records": 587
+      },
+      {
+        "state": "PUERTO RICO",
+        "records": 462
+      },
+      {
+        "state": "HAWAII",
+        "records": 249
+      },
+      {
+        "state": "NEBRASKA",
+        "records": 191
+      },
+      {
+        "state": "VIRGIN ISLANDS",
+        "records": 145
+      },
+      {
+        "state": "INDIANA",
+        "records": 117
+      },
+      {
+        "state": "SOUTH DAKOTA",
+        "records": 92
+      },
+      {
+        "state": "NEW HAMPSHIRE",
+        "records": 79
+      },
+      {
+        "state": "CONNECTICUT",
+        "records": 64
+      },
+      {
+        "state": "WYOMING",
+        "records": 26
+      },
+      {
+        "state": "NORTH DAKOTA",
+        "records": 25
+      },
+      {
+        "state": "VERMONT",
+        "records": 4
+      },
+      {
+        "state": "MAINE",
+        "records": 3
+      }
+    ],
+    "unique_cities": 12747,
+    "unique_valid_state_city_zip_combinations": 24950,
+    "county_available": false,
+    "latitude_longitude_available": false,
+    "year_built_available": false,
+    "property_type_available": false
+  },
+  "features": {
+    "price_usd": "Source price for rows marked sold; target.",
+    "bedrooms": "bed; optional source bedroom count, missing values retained for imputation.",
+    "bathrooms": "bath; optional source bathroom count, missing values retained for imputation.",
+    "living_area_sqft": "house_size; source living area in square feet.",
+    "lot_area_acres": "acre_lot; source lot area in acres.",
+    "state": "Normalized source state/jurisdiction label.",
+    "city": "Source city name after trimming whitespace.",
+    "zip_code": "Source ZIP normalized to five digits where possible."
+  },
+  "excluded_source_fields": {
+    "brokered_by": "Broker identifier; not a property attribute and not a model input.",
+    "street": "Street-level address; excluded to reduce privacy risk and leakage.",
+    "prev_sold_date": "Previous sale date; not the current listing/sold event and excluded.",
+    "status": "Used to select sold rows; constant in the trained target scope."
+  },
+  "limitations": [
+    "The source mixes listing and sold statuses; this project uses sold-labeled rows only.",
+    "The source price is not independently verified as a completed transaction price.",
+    "No county, coordinates, year built, or property type columns are present.",
+    "Sold-row coverage is smaller than the full archive and is absent for some states.",
+    "The source may have sparse observations in some locations."
+  ],
+  "processed_file": "data\\processed\\kaggle_usa_real_estate_sold_v25.csv",
+  "location_inventory_file": "data\\processed\\kaggle_usa_real_estate_locations_v25.csv",
+  "missingness_report": "reports\\kaggle_missingness.csv"
+}

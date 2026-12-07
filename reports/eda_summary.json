@@ -1,0 +1,56 @@
+{
+  "processed_input_rows": 43739,
+  "temporally_eligible_rows_analyzed": 14096,
+  "sale_year_range": [
+    2026,
+    2026
+  ],
+  "median_sale_price_usd": 550000.0,
+  "sale_price_percentiles_usd": {
+    "0.25": 385000.0,
+    "0.5": 550000.0,
+    "0.75": 845000.0,
+    "0.95": 3100000.0
+  },
+  "median_living_area_sqft": 1464.0,
+  "median_lot_area_sqft": 7100.0,
+  "median_price_per_sqft_usd_by_property_type": {
+    "005": 99.54699886749717,
+    "008": 348.79264085856653,
+    "001": 380.5774278215223,
+    "004": 401.68324407039023
+  },
+  "preprocessing_flagged_price_outliers_in_analyzed_rows": 1677,
+  "city_count": 33,
+  "zip_code_count": 78,
+  "state_comparison": "Not available: this sample contains Florida only.",
+  "geographic_map": "Not available: the source has no latitude/longitude.",
+  "unsupported_features": [
+    "bedrooms",
+    "bathrooms",
+    "individual bedroom area",
+    "garage availability",
+    "number of floors",
+    "property dimensions",
+    "latitude/longitude",
+    "property condition (only an improvement-quality code is present)"
+  ],
+  "figures": [
+    "price_distribution.png",
+    "price_by_city.png",
+    "price_by_zip.png",
+    "price_by_property_type.png",
+    "price_per_sqft_by_property_type.png",
+    "price_vs_living_area.png",
+    "price_vs_lot_area.png",
+    "price_vs_year_built.png",
+    "spearman_correlation.png"
+  ],
+  "tables": [
+    "median_price_by_city.csv",
+    "median_price_by_zip.csv",
+    "median_price_by_property_type.csv",
+    "median_price_per_sqft_by_property_type.csv",
+    "spearman_correlations.csv"
+  ]
+}

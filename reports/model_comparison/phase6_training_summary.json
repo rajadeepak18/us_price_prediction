@@ -1,0 +1,40 @@
+{
+  "input_file": "florida_miami_dade_feature_engineered_2026.csv",
+  "rows_used": 14096,
+  "model_features": [
+    "living_area_sqft",
+    "lot_area_sqft",
+    "house_age_at_sale",
+    "lot_to_living_area_ratio",
+    "state",
+    "city",
+    "zip_code",
+    "property_use_code",
+    "improvement_quality_code"
+  ],
+  "target": "price_usd",
+  "random_seed": 42,
+  "validation": {
+    "holdout": "GroupShuffleSplit by ZIP code",
+    "holdout_fraction": 0.2,
+    "training_rows": 11424,
+    "test_rows": 2672,
+    "training_zip_groups": 63,
+    "test_zip_groups": 16,
+    "cross_validation": "5-fold GroupKFold by ZIP code on training rows"
+  },
+  "selection_metric": "lowest mean grouped cross-validation RMSE",
+  "best_model": "xgboost",
+  "saved_model": "C:\\Users\\rajad\\Downloads\\project1\\US_house_prediction\\models\\phase6_best_model.joblib",
+  "comparison_report": "C:\\Users\\rajad\\Downloads\\project1\\US_house_prediction\\reports\\model_comparison\\phase6_model_comparison.csv",
+  "feature_importance_report": "C:\\Users\\rajad\\Downloads\\project1\\US_house_prediction\\reports\\model_comparison\\phase6_feature_importance.csv",
+  "limitations": [
+    "Exploratory results from Miami-Dade County, Florida, only.",
+    "All eligible records are from 2026; no historical or time-based validation is possible.",
+    "ZIP grouping tests transfer to held-out ZIP codes but does not establish statewide or national generalization.",
+    "No hyperparameter tuning was performed; this is a baseline comparison.",
+    "Valid high-price sales and flagged price outliers were retained.",
+    "RMSLE clips negative predictions to zero only for that metric; other metrics use raw predictions.",
+    "ZIP-level feature importance is associative, not causal."
+  ]
+}

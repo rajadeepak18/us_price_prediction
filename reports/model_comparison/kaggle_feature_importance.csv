@@ -1,0 +1,8 @@
+model,feature,importance,importance_type
+xgboost,categorical__zip_code,0.5129420161247253,model_feature_importance
+xgboost,numeric__living_area_sqft,0.18110942840576172,model_feature_importance
+xgboost,numeric__bathrooms,0.14020803570747375,model_feature_importance
+xgboost,categorical__city,0.050969045609235764,model_feature_importance
+xgboost,numeric__lot_area_acres,0.04653182625770569,model_feature_importance
+xgboost,categorical__state,0.034376826137304306,model_feature_importance
+xgboost,numeric__bedrooms,0.03386284410953522,model_feature_importance

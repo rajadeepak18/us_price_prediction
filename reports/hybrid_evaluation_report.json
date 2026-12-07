@@ -1,0 +1,424 @@
+{
+  "dataset": "Kaggle USA Real Estate Dataset, version 25",
+  "source_url": "https://www.kaggle.com/datasets/ahmedshahriarsakib/usa-real-estate-dataset",
+  "sample_rows": 100642,
+  "train_rows": 60350,
+  "validation_rows": 20295,
+  "test_rows": 19997,
+  "split_method": "Deterministic state-stratified sample; train/validation/test groups are disjoint by state+ZIP (or state+city where ZIP is unavailable).",
+  "ml_model_selection": {
+    "selected_model": "extra_trees_original_target",
+    "selection_metric": "validation RMSE (USD)",
+    "validation_rmse_usd": 589822.5772293851,
+    "comparison_candidates": [
+      "XGBoost",
+      "CatBoost",
+      "Random Forest",
+      "HistGradientBoosting",
+      "the previously selected Extra Trees benchmark"
+    ],
+    "target_transforms_compared": [
+      "original",
+      "log1p"
+    ],
+    "reason": "The saved validation comparison selected the lowest-RMSE supported candidate; Extra Trees is retained as a candidate because it was the previously selected model and outperformed the four requested families."
+  },
+  "blend": {
+    "model_weight": 0.3,
+    "comparable_weight": 0.7,
+    "selection_metric": "validation MAE (USD)",
+    "validation_metrics": {
+      "mae_usd": 172921.94181597742,
+      "rmse_usd": 571096.9784873707,
+      "r2": 0.43983759468766537,
+      "rmsle": 0.5850159362352374,
+      "median_absolute_percentage_error_pct": 23.117092695530697
+    },
+    "candidate_weights": [
+      {
+        "model_weight": 0.3,
+        "comparable_weight": 0.7,
+        "validation_mae_usd": 172921.94181597742,
+        "validation_rmse_usd": 571096.9784873707,
+        "validation_r2": 0.43983759468766537,
+        "validation_rmsle": 0.5850159362352374,
+        "validation_median_absolute_percentage_error_pct": 23.117092695530697
+      },
+      {
+        "model_weight": 0.35,
+        "comparable_weight": 0.65,
+        "validation_mae_usd": 172936.02023721085,
+        "validation_rmse_usd": 571404.3123885257,
+        "validation_r2": 0.4392345334682338,
+        "validation_rmsle": 0.5849740785457019,
+        "validation_median_absolute_percentage_error_pct": 23.186127940474652
+      },
+      {
+        "model_weight": 0.25,
+        "comparable_weight": 0.75,
+        "validation_mae_usd": 173096.82110762826,
+        "validation_rmse_usd": 570951.3978584383,
+        "validation_r2": 0.4401231447934276,
+        "validation_rmsle": 0.5854049438283035,
+        "validation_median_absolute_percentage_error_pct": 23.10494908413436
+      },
+      {
+        "model_weight": 0.4,
+        "comparable_weight": 0.6,
+        "validation_mae_usd": 173135.87697385036,
+        "validation_rmse_usd": 571873.1387754661,
+        "validation_r2": 0.4383139611351331,
+        "validation_rmsle": 0.5852608506365088,
+        "validation_median_absolute_percentage_error_pct": 23.243506223580233
+      },
+      {
+        "model_weight": 0.2,
+        "comparable_weight": 0.8,
+        "validation_mae_usd": 173476.02797537515,
+        "validation_rmse_usd": 570967.6942292843,
+        "validation_r2": 0.4400911837855205,
+        "validation_rmsle": 0.5861639804494923,
+        "validation_median_absolute_percentage_error_pct": 23.112670029012442
+      },
+      {
+        "model_weight": 0.45,
+        "comparable_weight": 0.55,
+        "validation_mae_usd": 173538.88442332498,
+        "validation_rmse_usd": 572503.0609066676,
+        "validation_r2": 0.437075877688363,
+        "validation_rmsle": 0.5858612480900446,
+        "validation_median_absolute_percentage_error_pct": 23.506672915164657
+      },
+      {
+        "model_weight": 0.15,
+        "comparable_weight": 0.85,
+        "validation_mae_usd": 174082.29743754477,
+        "validation_rmse_usd": 571145.853743513,
+        "validation_r2": 0.43974171166394416,
+        "validation_rmsle": 0.5873215520051606,
+        "validation_median_absolute_percentage_error_pct": 23.1044839703724
+      },
+      {
+        "model_weight": 0.5,
+        "comparable_weight": 0.5,
+        "validation_mae_usd": 174135.89102632264,
+        "validation_rmse_usd": 573293.547757171,
+        "validation_r2": 0.43552028312792346,
+        "validation_rmsle": 0.5867632024797798,
+        "validation_median_absolute_percentage_error_pct": 23.718786090920045
+      },
+      {
+        "model_weight": 0.1,
+        "comparable_weight": 0.9,
+        "validation_mae_usd": 174887.80802202167,
+        "validation_rmse_usd": 571485.7250196259,
+        "validation_r2": 0.43907472842869855,
+        "validation_rmsle": 0.5889138020160144,
+        "validation_median_absolute_percentage_error_pct": 23.16354992738823
+      },
+      {
+        "model_weight": 0.55,
+        "comparable_weight": 0.44999999999999996,
+        "validation_mae_usd": 174922.8659210981,
+        "validation_rmse_usd": 574243.936241737,
+        "validation_r2": 0.43364717745381465,
+        "validation_rmsle": 0.5879571767236069,
+        "validation_median_absolute_percentage_error_pct": 23.89108713229118
+      },
+      {
+        "model_weight": 0.6,
+        "comparable_weight": 0.4,
+        "validation_mae_usd": 175858.91803501808,
+        "validation_rmse_usd": 575353.4339679432,
+        "validation_r2": 0.4314565606660369,
+        "validation_rmsle": 0.589435883961762,
+        "validation_median_absolute_percentage_error_pct": 24.113859504235215
+      },
+      {
+        "model_weight": 0.05,
+        "comparable_weight": 0.95,
+        "validation_mae_usd": 175884.18381397592,
+        "validation_rmse_usd": 571987.0197932018,
+        "validation_r2": 0.43809023407978354,
+        "validation_rmsle": 0.5909879796516798,
+        "validation_median_absolute_percentage_error_pct": 23.450413579397882
+      },
+      {
+        "model_weight": 0.65,
+        "comparable_weight": 0.35,
+        "validation_mae_usd": 176946.54653108362,
+        "validation_rmse_usd": 576621.1224928419,
+        "validation_r2": 0.4289484327645896,
+        "validation_rmsle": 0.5911940990368865,
+        "validation_median_absolute_percentage_error_pct": 24.309829582105106
+      },
+      {
+        "model_weight": 0.0,
+        "comparable_weight": 1.0,
+        "validation_mae_usd": 177059.35861656244,
+        "validation_rmse_usd": 572649.3141360688,
+        "validation_r2": 0.4367882286171991,
+        "validation_rmsle": 0.5936092959755758,
+        "validation_median_absolute_percentage_error_pct": 23.67042387680584
+      },
+      {
+        "model_weight": 0.7,
+        "comparable_weight": 0.30000000000000004,
+        "validation_mae_usd": 178211.31704429915,
+        "validation_rmse_usd": 578045.9610524114,
+        "validation_r2": 0.4261227937494728,
+        "validation_rmsle": 0.5932285441666648,
+        "validation_median_absolute_percentage_error_pct": 24.690026169231842
+      },
+      {
+        "model_weight": 0.75,
+        "comparable_weight": 0.25,
+        "validation_mae_usd": 179659.6896510159,
+        "validation_rmse_usd": 579626.7907291783,
+        "validation_r2": 0.4229796436206871,
+        "validation_rmsle": 0.595537838767179,
+        "validation_median_absolute_percentage_error_pct": 25.06687606438227
+      },
+      {
+        "model_weight": 0.8,
+        "comparable_weight": 0.19999999999999996,
+        "validation_mae_usd": 181292.64928254025,
+        "validation_rmse_usd": 581362.3390200882,
+        "validation_r2": 0.4195189823782318,
+        "validation_rmsle": 0.5981225097532511,
+        "validation_median_absolute_percentage_error_pct": 25.392561961371403
+      },
+      {
+        "model_weight": 0.85,
+        "comparable_weight": 0.15000000000000002,
+        "validation_mae_usd": 183109.6758201937,
+        "validation_rmse_usd": 583251.2247640027,
+        "validation_r2": 0.4157408100221074,
+        "validation_rmsle": 0.6009850643996213,
+        "validation_median_absolute_percentage_error_pct": 25.779270577737666
+      },
+      {
+        "model_weight": 0.9,
+        "comparable_weight": 0.09999999999999998,
+        "validation_mae_usd": 185119.10130673344,
+        "validation_rmse_usd": 585291.9633861468,
+        "validation_r2": 0.41164512655231356,
+        "validation_rmsle": 0.6041301341943779,
+        "validation_median_absolute_percentage_error_pct": 26.213034471292424
+      },
+      {
+        "model_weight": 0.95,
+        "comparable_weight": 0.050000000000000044,
+        "validation_mae_usd": 187285.64447257147,
+        "validation_rmse_usd": 587482.9724153818,
+        "validation_r2": 0.40723193196885055,
+        "validation_rmsle": 0.6075647065349788,
+        "validation_median_absolute_percentage_error_pct": 26.651310887144714
+      },
+      {
+        "model_weight": 1.0,
+        "comparable_weight": 0.0,
+        "validation_mae_usd": 189590.91245199012,
+        "validation_rmse_usd": 589822.5772293851,
+        "validation_r2": 0.40250122627171814,
+        "validation_rmsle": 0.6112984740500204,
+        "validation_median_absolute_percentage_error_pct": 27.10122280526005
+      }
+    ],
+    "comparable_minimum_records": 5,
+    "comparable_count_validation": 17861,
+    "comparable_coverage_validation_pct": 88.00689825080069,
+    "comparable_count_test": 17277,
+    "comparable_coverage_test_pct": 86.39795969395409,
+    "comparable_search_order": [
+      "same ZIP",
+      "same city",
+      "same state"
+    ],
+    "similarity_constraints": {
+      "living_area_ratio": "0.5x through 2.0x",
+      "bedroom_difference": "at most 2 when both values are known",
+      "bathroom_difference": "at most 1.5 when both values are known",
+      "lot_area_ratio": "0.1x through 10x when both values are known",
+      "records_used_for_estimate": "up to the 50 nearest in feature space",
+      "price_aggregation": "weighted median, with exponential similarity weights"
+    },
+    "reference_records": "Training split only. Validation and test target prices are never used to produce their comparable estimates."
+  },
+  "validation_metrics": {
+    "baseline_xgboost": {
+      "mae_usd": 213605.1738885617,
+      "rmse_usd": 649542.7684258169,
+      "r2": 0.2753809665937137,
+      "rmsle": 0.6264078268634496,
+      "median_absolute_percentage_error_pct": 30.96922768446877
+    },
+    "selected_machine_learning": {
+      "mae_usd": 189590.91245199012,
+      "rmse_usd": 589822.5772293851,
+      "r2": 0.40250122627171814,
+      "rmsle": 0.6112984740500204,
+      "median_absolute_percentage_error_pct": 27.10122280526005
+    },
+    "hybrid": {
+      "mae_usd": 172921.94181597742,
+      "rmse_usd": 571096.9784873707,
+      "r2": 0.43983759468766537,
+      "rmsle": 0.5850159362352374,
+      "median_absolute_percentage_error_pct": 23.117092695530697
+    },
+    "comparable_only": {
+      "mae_usd": 167308.3616818767,
+      "rmse_usd": 493826.6197883255,
+      "r2": 0.4932183073202513,
+      "rmsle": 0.4550389898608826,
+      "median_absolute_percentage_error_pct": 21.62162162162162
+    }
+  },
+  "test_metrics": {
+    "baseline_xgboost": {
+      "mae_usd": 186628.71781309188,
+      "rmse_usd": 543038.7370520572,
+      "r2": 0.2946653265906024,
+      "rmsle": 0.6328161192114017,
+      "median_absolute_percentage_error_pct": 31.017673611111114
+    },
+    "previous_extra_trees": {
+      "mae_usd": 168857.55489647508,
+      "rmse_usd": 500637.0775282917,
+      "r2": 0.4005131876939093,
+      "rmsle": 0.638794021138491,
+      "median_absolute_percentage_error_pct": 27.313842394421727
+    },
+    "selected_machine_learning": {
+      "mae_usd": 168857.55489647505,
+      "rmse_usd": 500637.0775282917,
+      "r2": 0.4005131876939093,
+      "rmsle": 0.638794021138491,
+      "median_absolute_percentage_error_pct": 27.313842394421727
+    },
+    "hybrid": {
+      "mae_usd": 152594.40468421733,
+      "rmse_usd": 485432.6377185403,
+      "r2": 0.4363733009590811,
+      "rmsle": 0.6158977977734426,
+      "median_absolute_percentage_error_pct": 23.168234751332232
+    },
+    "comparable_only": {
+      "mae_usd": 147484.43578167507,
+      "rmse_usd": 351845.55326635565,
+      "r2": 0.5365425831472443,
+      "rmsle": 0.4746059737407571,
+      "median_absolute_percentage_error_pct": 21.428571428571427
+    }
+  },
+  "residual_range": {
+    "method": "Empirical 10th and 90th percentiles of signed validation residuals (actual minus hybrid estimate), giving a central 80% validation band.",
+    "coverage_target": 0.8,
+    "bands": {
+      "overall": {
+        "residual_p10_usd": -149575.90352617603,
+        "residual_p90_usd": 245053.90525441436,
+        "validation_records": 20295
+      },
+      "with_comparables": {
+        "residual_p10_usd": -136969.94842289068,
+        "residual_p90_usd": 243300.18761132832,
+        "validation_records": 17861
+      },
+      "model_only": {
+        "residual_p10_usd": -218836.60073266175,
+        "residual_p90_usd": 254173.90389665787,
+        "validation_records": 2434
+      }
+    },
+    "validation_interval_evaluation": {
+      "records": 20295,
+      "empirical_coverage_pct": 79.99507267799952,
+      "mean_width_usd": 386948.20896245626
+    },
+    "independent_test_interval_evaluation": {
+      "records": 19997,
+      "empirical_coverage_pct": 80.34705205780868,
+      "mean_width_usd": 387437.9629293051
+    },
+    "not_a_confidence_interval": true,
+    "geographic_caveat": "Validation/test ZIP groups are unseen in training, so same-ZIP comparable performance is not directly calibrated; held-out estimates use city/state fallback when available."
+  },
+  "state_performance_file": "reports\\hybrid_state_performance.csv",
+  "price_range_performance_file": "reports\\hybrid_price_range_performance.csv",
+  "feature_importance_file": "reports\\hybrid_feature_importance.csv",
+  "validation_predictions_file": "reports\\hybrid_validation_predictions.csv",
+  "test_predictions_file": "reports\\hybrid_test_predictions.csv",
+  "state_holdout_examples": [
+    {
+      "state": "FLORIDA",
+      "actual_price_usd": 274900.0,
+      "model_price_usd": 312570.9188048749,
+      "comparable_price_usd": 325000.0,
+      "hybrid_price_usd": 321271.2756414625,
+      "comparable_count": 50,
+      "comparison_level": "state",
+      "comparison_location": "FLORIDA",
+      "absolute_percentage_error_pct": 16.868416020903044
+    },
+    {
+      "state": "TEXAS",
+      "actual_price_usd": 175000.0,
+      "model_price_usd": 300975.6865816407,
+      "comparable_price_usd": 245999.0,
+      "hybrid_price_usd": 262492.0059744922,
+      "comparable_count": 50,
+      "comparison_level": "state",
+      "comparison_location": "TEXAS",
+      "absolute_percentage_error_pct": 49.9954319854241
+    },
+    {
+      "state": "CALIFORNIA",
+      "actual_price_usd": 400000.0,
+      "model_price_usd": 395585.3342915289,
+      "comparable_price_usd": 593300.0,
+      "hybrid_price_usd": 533985.6002874586,
+      "comparable_count": 12,
+      "comparison_level": "city",
+      "comparison_location": "Corona, CALIFORNIA",
+      "absolute_percentage_error_pct": 33.496400071864656
+    },
+    {
+      "state": "ARIZONA",
+      "actual_price_usd": 479900.0,
+      "model_price_usd": 423947.05146616965,
+      "comparable_price_usd": 409000.0,
+      "hybrid_price_usd": 413484.1154398509,
+      "comparable_count": 50,
+      "comparison_level": "state",
+      "comparison_location": "ARIZONA",
+      "absolute_percentage_error_pct": 13.839525851250073
+    },
+    {
+      "state": "NEW YORK",
+      "actual_price_usd": 498500.0,
+      "model_price_usd": 270754.63177291077,
+      "comparable_price_usd": 119900.0,
+      "hybrid_price_usd": 165156.38953187322,
+      "comparable_count": 50,
+      "comparison_level": "state",
+      "comparison_location": "NEW YORK",
+      "absolute_percentage_error_pct": 66.86933008387699
+    }
+  ],
+  "geographic_coverage": {
+    "county_available": false,
+    "coordinates_available": false,
+    "property_type_available": false,
+    "training_locations_only": true
+  },
+  "limitations": [
+    "Source prices labeled sold are not independently verified as completed transactions.",
+    "The source has no county, coordinates, year built, or property type.",
+    "The comparable reference contains training rows only; held-out ZIPs require city/state fallback.",
+    "A validation-residual range is empirical and is not a confidence interval.",
+    "Thin local coverage and extreme prices can still produce large errors.",
+    "The output is an approximate data-driven estimate, not an appraisal or guaranteed sale price."
+  ]
+}

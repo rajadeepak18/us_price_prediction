@@ -1,0 +1,18 @@
+{
+  "sdf_input_rows": 125117,
+  "exact_duplicate_sdf_rows_removed": 0,
+  "invalid_or_nonpositive_price_rows_removed": 5497,
+  "rows_outside_supported_residential_codes_removed": 12047,
+  "sales_outside_included_qualification_codes_removed": 63613,
+  "nonimproved_or_unknown_rows_removed": 221,
+  "invalid_sale_year_or_month_rows_removed": 0,
+  "nal_rows_missing_join_key_removed": 0,
+  "exact_duplicate_nal_feature_rows_removed": 0,
+  "sales_without_matching_nal_features": 0,
+  "price_iqr_outlier_count": 5126,
+  "price_iqr_lower_bound": -300000.0,
+  "price_iqr_upper_bound": 1540000.0,
+  "output_rows": 43739,
+  "temporally_eligible_model_rows": 14096,
+  "temporally_ineligible_rows": 29643
+}

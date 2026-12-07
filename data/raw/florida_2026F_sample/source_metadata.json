@@ -1,0 +1,36 @@
+{
+  "source_agency": "Florida Department of Revenue",
+  "dataset_release": "2026F",
+  "county_label_in_portal": "Dade",
+  "county_code": "23",
+  "county_name": "Miami-Dade",
+  "retrieved_date": "2026-12-07",
+  "source_page": "https://floridarevenue.com/property/Pages/DataPortal_RequestAssessmentRollGISData.aspx",
+  "schema_guide": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/User%20Guides/2026%20Users%20guide%20and%20quick%20reference/2026_NAL_SDF_NAP_Users_Guide.pdf",
+  "access_and_use": "Florida public-records data; use and redistribution remain subject to Florida public-records law and applicable restrictions. Review current DOR terms before redistribution.",
+  "files": [
+    {
+      "name": "Dade_23_Final_NAL_2026.zip",
+      "url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files/NAL/2026F/Dade%2023%20Final%20NAL%202026.zip",
+      "archive_bytes": 60286847,
+      "archive_member": "NAL23F202601.csv",
+      "member_uncompressed_bytes": 472320708,
+      "sha256": "7AA5D4F6720AD8DEF25DF72D3B077EEB909B2BF349BCF4EA978993B881A8F930"
+    },
+    {
+      "name": "Dade_23_Final_SDF_2026.zip",
+      "url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files/SDF/2026F/Dade%2023%20Final%20SDF%202026.zip",
+      "archive_bytes": 2324867,
+      "archive_member": "SDF23F202601.csv",
+      "member_uncompressed_bytes": 17286857,
+      "sha256": "208B3283A0A7C1A623E6619F0D7375F12754DBDB8E680D33343F72CF8713AA03"
+    }
+  ],
+  "processing_notes": [
+    "The source ZIP archives are retained unchanged; their CRC checks passed.",
+    "The NAL archive contains owner and mailing-address fields. The preprocessing pipeline reads only the needed property fields and excludes parcel identifiers and addresses from processed output.",
+    "Preprocessing retains residential use codes 001, 002, 004-008, sale qualification codes 01/02, improved transactions (VI_CD I), and positive sale prices. IQR price outliers are flagged, not automatically removed.",
+    "SDF sale dates have year and month but no day; same-assessment-year January sales are marked ineligible for modeling because ordering against the January 1 assessment snapshot is ambiguous.",
+    "This is a one-county sample and is not representative of statewide Florida housing."
+  ]
+}

@@ -1,0 +1,104 @@
+
+# ==========================================
+# PYTHON
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==========================================
+# JUPYTER NOTEBOOKS
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+
+.streamlit/secrets.toml
+.streamlit/*secrets*
+
+# ==========================================
+# DATASETS AND LARGE DATA FILES
+# ==========================================
+data/raw/
+data/processed/
+
+*.csv
+*.parquet
+*.feather
+*.arrow
+*.zip
+*.gz
+*.tar
+*.7z
+
+# ==========================================
+# MACHINE LEARNING MODELS
+# ==========================================
+models/
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.keras
+*.onnx
+*.pt
+*.pth
+*.model
+
+# ==========================================
+# LOGS AND TEMPORARY FILES
+# ==========================================
+*.log
+logs/
+tmp/
+temp/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# IDE AND EDITOR FILES
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# STREAMLIT
+# ==========================================
+.streamlit/credentials.toml
+
+# ==========================================
+# TEST AND COVERAGE OUTPUT
+# ==========================================
+.coverage
+htmlcov/
+

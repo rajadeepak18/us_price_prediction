@@ -1,0 +1,36 @@
+{
+  "input_rows": 43739,
+  "temporally_eligible_rows": 14096,
+  "model_input_rows": 14096,
+  "model_target_rows": 14096,
+  "house_age_missing_count": 0,
+  "lot_to_living_area_ratio_missing_count": 6171,
+  "median_house_age_at_sale_years": 44.0,
+  "median_lot_to_living_area_ratio": 3.6812536960378472,
+  "model_features": [
+    "living_area_sqft",
+    "lot_area_sqft",
+    "house_age_at_sale",
+    "lot_to_living_area_ratio",
+    "state",
+    "city",
+    "zip_code",
+    "property_use_code",
+    "improvement_quality_code"
+  ],
+  "excluded_target_or_post_sale_columns": [
+    "price_usd",
+    "sale_year",
+    "sale_month",
+    "sale_qualification_code",
+    "price_outlier_flag",
+    "price_per_sqft"
+  ],
+  "notes": [
+    "House age is measured in whole years at the recorded sale year.",
+    "Lot-to-living-area ratio is missing when either area is absent or non-positive.",
+    "Price per square foot is target-derived and is not included as a model feature.",
+    "Bedrooms, bathrooms, and per-bedroom ratios are unavailable in this source.",
+    "City and ZIP remain categorical for encoding inside the training pipeline."
+  ]
+}

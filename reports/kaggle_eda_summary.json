@@ -1,0 +1,24 @@
+{
+  "records_analyzed": 811764,
+  "jurisdictions": 52,
+  "cities": 12747,
+  "valid_zip_codes": 19738,
+  "mean_source_price_usd": 484172.0493554777,
+  "median_source_price_usd": 344900.0,
+  "figures": [
+    "kaggle_price_distribution.png",
+    "kaggle_price_by_state.png",
+    "kaggle_records_by_state.png",
+    "kaggle_price_vs_living_area.png",
+    "kaggle_price_vs_bedrooms.png",
+    "kaggle_price_vs_bathrooms.png",
+    "kaggle_price_vs_lot_area.png",
+    "kaggle_correlation.png"
+  ],
+  "tables": [
+    "kaggle_price_by_state.csv",
+    "kaggle_spearman_correlations.csv",
+    "kaggle_top_expensive_locations.csv"
+  ],
+  "interpretation_note": "Prices describe source records labeled sold and are not independently verified deed/closing prices. Graphs show association, not causation."
+}
